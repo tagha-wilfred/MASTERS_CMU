@@ -12,8 +12,6 @@ derivations, implementations, experiments, visualizations, and interpretations:
 
 **[Open the project notebook](notebooks/mathematical_foundations_for_machine_learning.ipynb)**
 
-> After publishing this folder on GitHub, add your repository URL and optional
-> Colab or Binder badge here.
 
 ## Project overview
 

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it using this metadata."
+title: "Mathematical Foundations for Machine Learning: From Derivations to Implementations"
+type: software
+authors:
+  - family-names: Wtagha
+    given-names: Wilfred
+year: 2026
+license: MIT
+repository-code: "https://github.com/USERNAME/REPOSITORY"
+abstract: >-
+  A Jupyter-notebook project connecting mathematical derivations to
+  from-scratch implementations of linear regression, logistic regression,
+  principal component analysis, K-means clustering, and an integrated
+  machine-learning pipeline.
+keywords:
+  - machine learning
+  - linear algebra
+  - optimization
+  - numerical methods
+  - principal component analysis
+  - clustering

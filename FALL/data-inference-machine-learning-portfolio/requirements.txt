@@ -1,0 +1,17 @@
+jupyterlab>=4.0
+ipykernel>=6.0
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+seaborn>=0.13
+scipy>=1.11
+statsmodels>=0.14
+scikit-learn>=1.4
+openpyxl>=3.1
+yfinance>=0.2
+wbgapi>=1.0
+world-bank-data>=0.1
+adjustText>=1.0
+torch>=2.2
+ydf>=0.10
+
